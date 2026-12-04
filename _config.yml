@@ -21,7 +21,7 @@ plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-t
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
 title:		           'Ignacio Lopez-Gomez'
-#description:	       'a minimalist Jekyll theme'
+description:         'Research Scientist working on AI for weather, climate, and environmental risk.'
 author:              'Ignacio Lopez-Gomez'
 
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
