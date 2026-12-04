@@ -5,6 +5,7 @@ author: "Ignacio Lopez-Gomez"
 categories: journal
 tags: [radiation,clouds]
 image: indianocean_amo_2020029.jpg
+math: true
 ---
 
 Clouds cover on average about two thirds of the globe and have a strong presence in Earth's radiative energy budget. They cool the planet by reflecting about $50~\mathrm{W}~\mathrm{m}^{-2}$ of shortwave radiation back to space, or about 15% of incoming solar radiation. They also contribute to the greenhouse effect, by absorbing a sizable amount of infrared radiation emitted from Earth's surface. Their net effect on the current climate is cooling, on the order of $20~\mathrm{W}~\mathrm{m}^{-2}$ (IPCC AR5, 2013).
