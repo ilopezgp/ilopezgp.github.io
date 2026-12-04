@@ -5,6 +5,10 @@ author: "Leonardo Zepeda-Núñez and Ignacio Lopez-Gomez"
 categories: journal
 tags: [generative AI, climate models]
 image: GenFocal3-HurricaneEvolutionComparison.gif
+thumbnail: GenFocal3-thumbnail-animated.webp
+thumbnail_fit: contain
+description: "A generative AI framework that turns coarse global climate projections into fine-scale regional weather trajectories with realistic statistics."
+venue: Google Research Blog
 canonical_url: https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/
 ---
 

@@ -8,26 +8,19 @@ layout: default
 
 <ul class="posts-container">
   {% for post in site.posts %}
-    {% unless post.next %}
-      <h3>{{ post.date | date: '%Y' }}</h3>
-    {% else %}
-      {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
-      {% capture nyear %}{{ post.next.date | date: '%Y' }}{% endcapture %}
-      {% if year != nyear %}
-        <h3>{{ post.date | date: '%Y' }}</h3>
-      {% endif %}
-    {% endunless %}
-    <li itemscope class="post-list-item">
-      {% if post.image %}
+    {% assign thumb = post.thumbnail | default: post.image %}
+    <li class="post-list-item">
+      {% if thumb %}
         <div class="post-thumbnail">
           <a href="{{ site.github.url }}{{ post.url }}">
-            <img src="{{ site.github.url }}/assets/img/{{ post.image }}" alt="{{ post.title }}" class="thumbnail-img">
+            <img src="{{ site.github.url }}/assets/img/{{ thumb }}" alt="{{ post.title }}" class="thumbnail-img{% if post.thumbnail_fit == 'contain' %} thumbnail-contain{% endif %}" loading="lazy">
           </a>
         </div>
       {% endif %}
       <div class="post-details">
         <a href="{{ site.github.url }}{{ post.url }}" class="post-title">{{ post.title }}</a>
-        <p class="post-date"><span><i class="fa fa-calendar" aria-hidden="true"></i> {{ post.date | date: "%B %-d" }} - <i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</span></p>
+        {% if post.description %}<p class="post-summary">{{ post.description }}</p>{% endif %}
+        <p class="post-date">{{ post.date | date: "%B %-d, %Y" }} &middot; {% include read-time.html %}{% if post.venue %} &middot; {{ post.venue }}{% endif %}</p>
       </div>
     </li>
   {% endfor %}
