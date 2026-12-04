@@ -5,6 +5,7 @@ author: "Ignacio Lopez-Gomez"
 categories: journal
 tags: [inverse problem, climate models]
 image: satellite-over-earth.jpg
+math: true
 ---
 
 *This research post first appeared in the Climate Modeling Alliance [blog](https://clima.caltech.edu/category/blog/).*

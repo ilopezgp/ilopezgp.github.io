@@ -5,6 +5,7 @@ author: "Ignacio Lopez-Gomez"
 categories: journal
 tags: [turbulence,convection,clouds]
 image: castellanus_andros.jpg
+math: true
 ---
 
 The landform in the [photograph](https://earthobservatory.nasa.gov/images/91584/castellanus-cloud-tower?src=ve) shown above is Andros Island, in the Bahamas. Andros Island is about 60 km wide, close to the horizontal resolution that current climate models can afford. Climate models leverage our knowledge of the equations of fluid motion to forecast future changes in the atmosphere and the ocean due to, among other things, anthropogenic forcing.
