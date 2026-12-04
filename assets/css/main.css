@@ -84,7 +84,8 @@ hr {
 .container {
   margin-left: auto;
   margin-right: auto;
-  width: 615px;
+  width: 90vw;
+  max-width: 720px;
 }
 
 /*48em*/
@@ -92,6 +93,16 @@ hr {
 @media (max-width: 768px) {
   .container {
     width: 90vw;
+  }
+}
+
+@media (min-width: 769px) {
+  .post-container > picture > img,
+  .post-container > img {
+    display: block;
+    max-width: 615px;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
