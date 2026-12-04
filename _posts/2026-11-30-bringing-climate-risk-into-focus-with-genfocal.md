@@ -4,7 +4,7 @@ title: "Bringing climate risk into focus with GenFocal"
 author: "Leonardo Zepeda-Núñez and Ignacio Lopez-Gomez"
 categories: journal
 tags: [generative AI, climate models]
-image: GenFocal4-TropicalCycloneTracks.gif
+image: GenFocal3-HurricaneEvolutionComparison.gif
 canonical_url: https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/
 ---
 
