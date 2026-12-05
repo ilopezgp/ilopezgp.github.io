@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", function() {
     });
   };
 
-  if (window.location.pathname.includes('publications')) {
+  if (document.getElementById('publications-filter')) {
     const links = document.querySelectorAll(".post-container a");
     // Move a tag link into the entry's own row of links, keeping Cite last
     const toLinkRow = (link) => {
