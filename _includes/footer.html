@@ -31,10 +31,23 @@ document.addEventListener("DOMContentLoaded", function() {
 
   if (window.location.pathname.includes('publications')) {
     const links = document.querySelectorAll(".post-container a");
+    // Move a tag link into the entry's own row of links, keeping Cite last
+    const toLinkRow = (link) => {
+      const entry = link.closest("p");
+      if (!entry) return;
+      let row = entry.querySelector(".pub-links");
+      if (!row) {
+        row = document.createElement("span");
+        row.className = "pub-links";
+        entry.appendChild(row);
+      }
+      row.insertBefore(link, row.querySelector(".cite-btn"));
+    };
     links.forEach(link => {
       const text = link.textContent.trim().toLowerCase();
       if (text === "doi" || text === "arxiv") {
         link.classList.add(text === "doi" ? "tag-doi" : "tag-arxiv");
+        toLinkRow(link);
 
         // Avoid adding duplicate Cite buttons if a paper lists both [doi] and [arxiv]
         if (link.parentNode && link.parentNode.querySelector(".cite-btn")) {
@@ -46,7 +59,7 @@ document.addEventListener("DOMContentLoaded", function() {
         btn.className = "cite-btn";
         btn.textContent = "Cite";
         btn.title = "Copy official BibTeX citation";
-        link.parentNode.insertBefore(btn, link.nextSibling);
+        link.parentNode.appendChild(btn);
 
         // Click handler
         btn.addEventListener("click", function(e) {
@@ -130,14 +143,9 @@ document.addEventListener("DOMContentLoaded", function() {
               fallbackCopy();
             });
         });
-      } else if (text === "pdf") {
-        link.classList.add("tag-pdf");
-      } else if (text === "cover") {
-        link.classList.add("tag-cover");
-      } else if (text === "abstract") {
-        link.classList.add("tag-abstract");
-      } else if (text === "website") {
-        link.classList.add("tag-website");
+      } else if (["pdf", "cover", "abstract", "website", "recording"].includes(text)) {
+        link.classList.add("tag-" + text);
+        toLinkRow(link);
       }
     });
   }
