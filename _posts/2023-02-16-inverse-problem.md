@@ -8,9 +8,10 @@ image: satellite-over-earth.jpg
 math: true
 description: "Why training machine-learned climate parameterizations is better posed as an inverse problem than as standard supervised learning."
 venue: CliMA Blog
+canonical_url: https://clima.caltech.edu/2023/02/16/learning-about-climate-model-parameterizations-as-an-inverse-problem/
 ---
 
-*This research post first appeared in the Climate Modeling Alliance [blog](https://clima.caltech.edu/category/blog/).*
+*This research post first appeared in the Climate Modeling Alliance [blog](https://clima.caltech.edu/2023/02/16/learning-about-climate-model-parameterizations-as-an-inverse-problem/).*
 
 Over the past few years, machine learning has become a fundamental component of some newly developed Earth system parameterizations. These parameterizations offer the potential to improve the representation of biological, chemical, and physical processes by learning better approximations derived from data. Parameters within data-driven representations are learned using some kind of algorithm, in a process referred to as model training or calibration. Gradient-based supervised learning is the dominant training method for such parameterizations, mainly due to the availability of efficient and easy-to-use open source implementations with extensive user bases (e.g., scikit-learn, TensorFlow, PyTorch). However, these learning algorithms impose strong constraints on the relation between the machine-learned parameterizations and the training data that are not always desirable in a climate modeling setting.
 

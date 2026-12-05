@@ -7,9 +7,10 @@ tags: [generative AI, climate models]
 image: DynGenDown-1-Cartoon.width-1250.png
 description: "Combining regional climate models with diffusion models to produce local climate risk assessments at a fraction of the usual cost."
 venue: Google Research Blog
+canonical_url: https://research.google/blog/zooming-in-efficient-regional-environmental-risk-assessment-with-generative-ai/
 ---
 
-*This research post first appeared in the Google Research [blog](https://research.google/blog/).*
+*This research post first appeared in the Google Research [blog](https://research.google/blog/zooming-in-efficient-regional-environmental-risk-assessment-with-generative-ai/).*
 
 [Earth system models](https://www.nobelprize.org/prizes/physics/2021/popular-information/) represent our best tool to predict and prepare for future changes to Earth’s environment. However, the immense computational cost of running these models at high resolution limits their ability to make regional projections at fine scales. Indeed, a typical limiting scale for these models is comparable in size to the island of Hawai’i (~100 km). Obtaining more granular projections, for instance at the city level (~10 km), is critical for planning everything from farming strategies and water management to protecting communities from floods, heatwaves, and wildfires.
 

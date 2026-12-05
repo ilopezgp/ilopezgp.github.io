@@ -13,15 +13,13 @@ backup_image: Human-Impact-on-the-Planet.jpg
 
 [Empirical Research Assistance (ERA): From Nature publication to catalyzing Computational Discovery](https://research.google/blog/empirical-research-assistance-era-from-nature-publication-to-catalyzing-computational-discovery/), *Google Research Blog*.
 
-[AI ‘Scientists’ Help Human Ones Answer Urgent Climate Questions](https://www.bloomberg.com/news/articles/2026-03-13/ai-scientists-help-human-ones-answer-urgent-climate-questions?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc3MzQwNDI5NiwiZXhwIjoxNzc0MDA5MDk2LCJhcnRpY2xlSWQiOiJUQlUzVzJLR0NUSEQwMCIsImJjb25uZWN0SWQiOiJEQ0NGODY3Qzk2ODk0MzJDQjRBMEMwM0FENDNGNTJENyJ9.Ctpa5CSog_55l2339ZVv4MR2m6EXnAMqTbA7d8gR6Gg&leadSource=uverify%20wall), *Bloomberg*.
+[AI ‘Scientists’ Help Human Ones Answer Urgent Climate Questions](https://www.bloomberg.com/news/articles/2026-03-13/ai-scientists-help-human-ones-answer-urgent-climate-questions), *Bloomberg*.
 
 ### 2025
 
 [Local predictions of climate change are hazy. But cities need answers fast](https://www.science.org/content/article/local-predictions-climate-change-are-hazy-cities-need-answers-fast), *Science*.
 
 [Google AI Unveils a Hybrid AI-Physics Model for Accurate Regional Climate Risk Forecasts with Better Uncertainty Assessment](https://www.marktechpost.com/2025/06/12/google-ai-unveils-a-hybrid-ai-physics-model-for-accurate-regional-climate-risk-forecasts-with-better-uncertainty-assessment/), *MarkTechPost*.
-
-[Zooming in: Efficient regional environmental risk assessment with generative AI](https://research.google/blog/zooming-in-efficient-regional-environmental-risk-assessment-with-generative-ai/), *Google Research Blog*.
 
 [Earth scientists to environmentalists: AI isn’t all bad](https://thebulletin.org/2025/03/earth-scientists-to-environmentalists-ai-isnt-all-bad/), *Bulletin of the Atomic Scientists*.
 
@@ -38,10 +36,6 @@ backup_image: Human-Impact-on-the-Planet.jpg
 ### 2023
 
 [(*In Spanish*) La inteligencia artificial de Google predice el tiempo que hará en el planeta en solo un minuto](https://elpais.com/ciencia/2023-11-14/la-inteligencia-artificial-de-google-predice-el-tiempo-que-hara-en-el-planeta-en-solo-un-minuto.html), *El País*.
-
-
-[Learning about climate model parameterizations as an inverse problem](https://clima.caltech.edu/2023/02/16/learning-about-climate-model-parameterizations-as-an-inverse-problem/), *Climate Modeling Alliance Blog*.
-
 
 ### 2022
 
