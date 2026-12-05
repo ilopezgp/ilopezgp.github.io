@@ -6,6 +6,7 @@ categories: journal
 tags: [turbulence,convection,clouds]
 image: castellanus_andros.jpg
 math: true
+description: "Why clouds and turbulence are too small for climate models to resolve, and how their effects are represented instead."
 ---
 
 The landform in the [photograph](https://earthobservatory.nasa.gov/images/91584/castellanus-cloud-tower?src=ve) shown above is Andros Island, in the Bahamas. Andros Island is about 60 km wide, close to the horizontal resolution that current climate models can afford. Climate models leverage our knowledge of the equations of fluid motion to forecast future changes in the atmosphere and the ocean due to, among other things, anthropogenic forcing.

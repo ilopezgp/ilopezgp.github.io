@@ -5,6 +5,8 @@ author: "Ignacio Lopez-Gomez"
 categories: journal
 tags: [generative AI, climate models]
 image: DynGenDown-1-Cartoon.width-1250.png
+description: "Combining regional climate models with diffusion models to produce local climate risk assessments at a fraction of the usual cost."
+venue: Google Research Blog
 ---
 
 *This research post first appeared in the Google Research [blog](https://research.google/blog/).*

@@ -6,6 +6,8 @@ categories: journal
 tags: [inverse problem, climate models]
 image: satellite-over-earth.jpg
 math: true
+description: "Why training machine-learned climate parameterizations is better posed as an inverse problem than as standard supervised learning."
+venue: CliMA Blog
 ---
 
 *This research post first appeared in the Climate Modeling Alliance [blog](https://clima.caltech.edu/category/blog/).*
