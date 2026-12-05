@@ -13,7 +13,7 @@ backup_image: Human-Impact-on-the-Planet.jpg
 
 [Empirical Research Assistance (ERA): From Nature publication to catalyzing Computational Discovery](https://research.google/blog/empirical-research-assistance-era-from-nature-publication-to-catalyzing-computational-discovery/), *Google Research Blog*.
 
-[AI ‘Scientists’ Help Human Ones Answer Urgent Climate Questions](https://www.bloomberg.com/news/articles/2026-03-13/ai-scientists-help-human-ones-answer-urgent-climate-questions?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc3MzQwNDI5NiwiZXhwIjoxNzc0MDA5MDk2LCJhcnRpY2xlSWQiOiJUQlUzVzJLR0NUSEQwMCIsImJjb25uZWN0SWQiOiJEQ0NGODY3Qzk2ODk0MzJDQjRBMEMwM0FENDNGNTJENyJ9.Ctpa5CSog_55l2339ZVv4MR2m6EXnAMqTbA7d8gR6Gg&leadSource=uverify%20wall), *Bloomberg*.
+[AI ‘Scientists’ Help Human Ones Answer Urgent Climate Questions](https://www.bloomberg.com/news/articles/2026-03-13/ai-scientists-help-human-ones-answer-urgent-climate-questions), *Bloomberg*.
 
 ### 2025
 
