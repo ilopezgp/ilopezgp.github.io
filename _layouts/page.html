@@ -7,9 +7,12 @@ layout: default
 </h1>
 
 {% if page.image %}
+  {% assign fallback = page.backup_image | default: page.image %}
   <picture>
+      {% if page.backup_image %}
       <source srcset="{{ site.github.url }}/assets/img/{{ page.image }}" type="image/webp">
-      <img src="{{ site.github.url }}/assets/img/{{ page.backup_image }}">
+      {% endif %}
+      <img src="{{ site.github.url }}/assets/img/{{ fallback }}"{% if page.banner_wide %} class="banner-wide"{% endif %} alt="{{ page.title }}">
   </picture>
 {% endif %}
 

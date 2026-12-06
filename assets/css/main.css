@@ -106,6 +106,12 @@ hr {
   }
 }
 
+.post-container > picture > img.banner-wide {
+  display: block;
+  width: 100%;
+  max-width: none;
+}
+
 /*
   Masthead
 */
