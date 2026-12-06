@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Publications & Conferences
-image: stratocumulus-baja.webp
-backup_image: stratocumulus-baja.jpg
+image: banner-clouds.jpg
+banner_wide: true
 ---
 <div class="filter-container">
   <input type="text" id="publications-filter" placeholder="Filter by keyword, author, or year..." aria-label="Filter publications">
